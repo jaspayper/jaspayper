@@ -70,11 +70,6 @@ I build web and mobile apps for schools, businesses, and local communities. Two 
 
 [![Jasper Boticario’s GitHub contribution calendar for the past year](https://ghchart.rshah.org/jaspayper)](https://github.com/jaspayper#year-list-container)
 
-## 📊 GitHub stats
-
-![GitHub statistics for jaspayper](https://github-readme-stats.vercel.app/api?username=jaspayper&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-<!-- ![GitHub contribution streak](https://nirzak-streak-stats.vercel.app/?user=jaspayper&theme=dark&hide_border=false)<br/> -->
-![Most used languages in public repositories](https://github-readme-stats.vercel.app/api/top-langs/?username=jaspayper&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
 <!-- [![Profile visits](https://visitcount.itsvg.in/api?id=jaspayper&icon=0&color=0)](https://visitcount.itsvg.in) -->
 

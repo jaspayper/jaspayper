@@ -1,12 +1,81 @@
+# Hi, I'm Jasper Boticario 👋
 
-# 💻 Tech Stack:
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![Expo](https://img.shields.io/badge/expo-1C1E24?style=for-the-badge&logo=expo&logoColor=#D04A37) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white) ![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=for-the-badge&logo=nodemon&logoColor=%BBDEAD) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Query](https://img.shields.io/badge/-React%20Query-FF4154?style=for-the-badge&logo=react%20query&logoColor=white) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![React Hook Form](https://img.shields.io/badge/React%20Hook%20Form-%23EC5990.svg?style=for-the-badge&logo=reacthookform&logoColor=white) ![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white) ![Radix UI](https://img.shields.io/badge/radix%20ui-161618.svg?style=for-the-badge&logo=radix-ui&logoColor=white) ![Chart.js](https://img.shields.io/badge/chart.js-F5788D.svg?style=for-the-badge&logo=chart.js&logoColor=white) ![Chakra](https://img.shields.io/badge/chakra-%234ED1C5.svg?style=for-the-badge&logo=chakraui&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Bun](https://img.shields.io/badge/Bun-%23000000.svg?style=for-the-badge&logo=bun&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=jaspayper&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=jaspayper&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=jaspayper&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+I build web and mobile apps for schools, businesses, and local communities. Two problems I keep coming back to are keeping devices in sync and making apps useful when the connection drops.
 
----
-[![](https://visitcount.itsvg.in/api?id=jaspayper&icon=0&color=0)](https://visitcount.itsvg.in)
+**🌐 Portfolio** · [jasperboticario-portfolio.vercel.app](https://jasperboticario-portfolio.vercel.app)
+
+## Selected projects
+
+| Project | What I built | Core stack |
+| --- | --- | --- |
+| Revly | A mobile garage that keeps fuel logs, service records, and maintenance reminders available offline. | React Native, Expo, SQLite, Drizzle ORM |
+| StockPilot | An offline-first point of sale with inventory tracking across branches. | React, Express, SQLite WASM, PostgreSQL |
+| [OLFU Queuing System](https://olfu-queuing-system.vercel.app) | A campus queue that updates in real time and keeps running when Redis is unavailable. | Node.js, Socket.IO, Redis, PostgreSQL |
+| [LIGTAS](https://ligtas-marikina.vercel.app) | Incident reporting, emergency advisories, and evacuation maps for Marikina residents and responders. | React, Express, Prisma, Capacitor |
+| [IMEYA](https://imeya-one.vercel.app) | A workspace where hospitality teams plan monthly budgets, compare forecasts with actual spending, and review approvals. | Next.js, Supabase, PostgreSQL, Recharts |
+| [Folio](https://folio-library-beta.vercel.app) | A library catalog with reservations, borrowing, and returns across branches. | React, Laravel, MySQL, Expo |
+
+## 💻 Tech stack
+
+### Languages
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-35566B?style=for-the-badge)
+
+### Web, mobile & desktop
+
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-087EA4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![React Native](https://img.shields.io/badge/React%20Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Expo](https://img.shields.io/badge/Expo-1C1E24?style=for-the-badge&logo=expo&logoColor=white)
+![Electron](https://img.shields.io/badge/Electron-2B2E3A?style=for-the-badge&logo=electron&logoColor=9FEAF9)
+
+### Backend & data
+
+![Node.js](https://img.shields.io/badge/Node.js-38783C?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-333333?style=for-the-badge&logo=express&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-D73527?style=for-the-badge&logo=laravel&logoColor=white)
+![Socket.IO](https://img.shields.io/badge/Socket.IO-101010?style=for-the-badge&logo=socketdotio&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-B3261E?style=for-the-badge&logo=redis&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-183C32?style=for-the-badge&logo=supabase&logoColor=3FCF8E)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
+
+### Development, testing & deployment
+
+![Git](https://img.shields.io/badge/Git-E44C30?style=for-the-badge&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![pnpm](https://img.shields.io/badge/pnpm-252525?style=for-the-badge&logo=pnpm&logoColor=F69220)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![Vitest](https://img.shields.io/badge/Vitest-24351F?style=for-the-badge&logo=vitest&logoColor=A3E635)
+![Playwright](https://img.shields.io/badge/Playwright-287B41?style=for-the-badge)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![Cloudinary](https://img.shields.io/badge/Cloudinary-3448C5?style=for-the-badge&logo=cloudinary&logoColor=white)
+
+### AI coding assistants
+
+![OpenAI Codex](https://img.shields.io/badge/OpenAI%20Codex-105B50?style=for-the-badge)
+![Google Antigravity](https://img.shields.io/badge/Google%20Antigravity-2459C4?style=for-the-badge)
+![Cursor](https://img.shields.io/badge/Cursor-242424?style=for-the-badge)
+![Grok Build](https://img.shields.io/badge/Grok%20Build-121212?style=for-the-badge)
+
+## 📈 GitHub contributions
+
+[![Jasper Boticario’s GitHub contribution calendar for the past year](https://ghchart.rshah.org/jaspayper)](https://github.com/jaspayper#year-list-container)
+
+## 📊 GitHub stats
+
+![GitHub statistics for jaspayper](https://github-readme-stats.vercel.app/api?username=jaspayper&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
+<!-- ![GitHub contribution streak](https://nirzak-streak-stats.vercel.app/?user=jaspayper&theme=dark&hide_border=false)<br/> -->
+![Most used languages in public repositories](https://github-readme-stats.vercel.app/api/top-langs/?username=jaspayper&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+
+<!-- [![Profile visits](https://visitcount.itsvg.in/api?id=jaspayper&icon=0&color=0)](https://visitcount.itsvg.in) -->
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
